@@ -1,0 +1,17 @@
+https://x.com/moongchiiiii__/status/1919061138005700731
+https://x.com/JuC0_o/status/1919041230161293486
+https://x.com/042_0m0_817/status/1919074705073659963
+https://x.com/OatS2tg/status/1919201624645321081
+https://x.com/taegeonzcom/status/1919284589945585749
+https://x.com/justice_j3/status/1919245341259428300
+https://x.com/no_wfa/status/1919234619687264307
+https://x.com/Guistarlyn/status/1919095519860973862
+https://x.com/hebaodan07/status/1919078661854023766
+https://x.com/hebaodan07/status/1919433416300208600
+https://x.com/powerup_tg/status/1919419128684638636
+https://x.com/powerup_tg/status/1919396682715808082
+https://x.com/taegeon_forever/status/1919655394273853739
+https://x.com/daomeitu/status/1919616814939832500
+https://x.com/justice_j3/status/1919710987328143703
+https://x.com/chocolemon0205/status/1921173025275142466
+https://x.com/Guistarlyn/status/1921838260596126113
