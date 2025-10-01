@@ -15,3 +15,6 @@ https://x.com/daomeitu/status/1919616814939832500
 https://x.com/justice_j3/status/1919710987328143703
 https://x.com/chocolemon0205/status/1921173025275142466
 https://x.com/Guistarlyn/status/1921838260596126113
+口型太建啊你做得很好，真的很好。谢谢，你也很好，你也很好
+https://x.com/b00_867/status/1940068654357586427
+https://x.com/yhdidit/status/1926644874050142568
